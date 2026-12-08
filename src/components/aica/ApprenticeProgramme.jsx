@@ -25,6 +25,15 @@ import { INTELLIGENCE_URL } from "@/lib/sites";
 // cohort is open, and moves to /pay/aica ("Claim Your Seat")
 // when paid cohorts begin. BETA_NOTE goes with it.
 //
+// BETA PRICE (founder, 2026-12-08): while the beta cohort
+// (from 4 January 2027) is open, Sprint 2 shows a struck $100
+// and $0, and the summary line says the beta is free, "so it's
+// not confusing". When paid cohorts begin, put back the struck
+// $1,000 and $100 and the sponsorship line ("One payment covers
+// Sprints 1 and 2. The full fee is $1,000, brought down to $100
+// by sponsorship from the AI Stakeholder Challenge."), with the
+// CTA change above.
+//
 // PARKED COPY — organisation-facing sponsorship. Kept off this
 // page, which speaks to participants (2026-09-01; reworded for
 // the package 2026-10-17):
@@ -73,14 +82,14 @@ const stages = [
   {
     id: "the-mentorship",
     name: "Sprint 2",
-    tag: "6 months",
-    badgeStrike: "$1,000",
-    badge: "$100",
+    tag: "3 months",
+    badgeStrike: "$100",
+    badge: "$0",
     title: "The Mentorship",
-    desc: "Six months of group mentorship with an AI executive educator. Each week brings a session of mentorship teaching, an AI Lab, tasks and a live group call, moving from foundations and character through visibility, relationships and leadership to career readiness and graduation. The early AI Labs build your basic AI fluency. Along the way you work with ideas drawn from entrepreneurship, and see why it is an important tool for growth, whether in a career or in a business. The aim is not to make you good at one job. It is to make you productive in any room you walk into, able to read a new environment, find where the value sits, and start delivering without being told how. You close the gaps in the website you started in AI Career Labs until it is the best representation of your value, and finish with an AI-optimised CV and a portfolio of high-impact work.",
+    desc: "Three months of group mentorship with an AI executive educator, two sessions a week. You don't wait to be hired before you start working. You put AI to work on real problems in the field you choose, for real people, and let the results speak. That changes how you walk into an interview: not desperate, but clear about what you bring. And if the job takes time to come, you are already busy with work that matters. Along the way you work with ideas drawn from entrepreneurship, and see why it is an important tool for growth, whether in a career or in a business. The aim is not to make you good at one job. It is to make you productive in any room you walk into, able to read a new environment, find where the value sits, and start delivering without being told how. You close the gaps in the website you started in AI Career Labs until it is the best representation of your value, and finish with an AI-optimised CV and a portfolio of high-impact work.",
     checkpointLabel: "Checkpoint · to graduate",
     checkpoint:
-      "At least 70% attendance, 19 of the 26 weekly sessions, and every task finished. Meet both and you graduate with a certificate.",
+      "At least 70% attendance, 9 of the 12 weeks, and every task finished. Meet both and you graduate with a certificate.",
     variant: "dark",
   },
   {
@@ -119,7 +128,7 @@ const whatYouGain = [
   {
     label: "Sprint 2 · The Mentorship",
     items: [
-      "Six months of mentorship from an AI executive educator, with an AI Lab every week",
+      "Three months of mentorship from an AI executive educator, two sessions a week",
       "Ideas from entrepreneurship, and why it is an important tool for growth in a career or a business",
       "Your website finished into real proof, with an AI-optimised CV and a portfolio behind it",
       "Job readiness for the roles that now expect AI skill, which is most of them",
@@ -149,8 +158,8 @@ const needs = [
   },
   {
     label: "Commitment",
-    value: "Five days, then one session a week.",
-    note: "Sprint 1 takes five days. The mentorship is a session and a group call each week for six months.",
+    value: "Five days, then two sessions a week.",
+    note: "Sprint 1 takes five days. The mentorship runs for three months.",
   },
 ];
 
@@ -375,8 +384,7 @@ function SprintIndex() {
       </ul>
 
       <p className="border-t border-dark-blue/15 pt-4 font-inter text-sm font-light text-dark-blue/80 sm:text-base">
-        One payment covers Sprints 1 and 2. The full fee is $1,000, brought
-        down to $100 by sponsorship from the AI Stakeholder Challenge.
+        For the beta cohort, Sprints 1 and 2 are free.
       </p>
     </div>
   );
