@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Awakening control</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/control/app.css">
+</head>
+<body>
+<div class="work" id="work">
+  <aside class="list" aria-label="Blog posts">
+    <div class="mast">
+      <div class="mast-words">
+        <h1>The Awakening</h1>
+        <p id="count"></p>
+      </div>
+      <button class="fold" type="button" id="fold" aria-expanded="true" aria-label="Minimize the list" title="Minimize the list">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/><path class="chevron" d="M16 9.5 13.5 12l2.5 2.5"/>
+        </svg>
+      </button>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Which posts">
+      <button role="tab" type="button" id="tab-next" aria-selected="true">Next up</button>
+      <button role="tab" type="button" id="tab-all" aria-selected="false">All posts</button>
+    </div>
+    <input class="search" id="search" type="search" placeholder="Search titles" aria-label="Search titles">
+    <ol class="posts" id="posts"></ol>
+    <button class="all-posts" type="button" id="open-panel" aria-haspopup="dialog">Overview, pipeline and coverage</button>
+  </aside>
+
+  <main class="focus">
+    <header class="head">
+      <div class="head-top">
+        <h2 id="title">Loading</h2>
+        <div class="head-links" id="head-links"></div>
+      </div>
+      <ol class="line" id="line" aria-label="Progress of this post"></ol>
+    </header>
+
+    <div class="panes">
+      <article class="post" id="post" tabindex="0" aria-label="The post"></article>
+      <section class="made" aria-label="What has been made">
+        <div class="tabs" role="tablist" id="made-tabs"></div>
+        <div class="made-body" id="made-body"></div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<dialog id="panel" aria-label="Across all posts">
+  <div class="panel-head">
+    <div class="tabs" role="tablist" id="panel-tabs"></div>
+    <button type="button" class="btn" id="close-panel">Close</button>
+  </div>
+  <div class="panel-body" id="panel-body"></div>
+</dialog>
+<button type="button" class="add-note" id="add-note" hidden>Add a note</button>
+<dialog id="zoom" aria-label="Full image"><img alt="" id="zoom-img"></dialog>
+<p class="toast" id="toast" role="status" hidden></p>
+<script src="/control/app.js"></script>
+</body>
+</html>

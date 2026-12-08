@@ -29,9 +29,9 @@ The script writes to `content/social/<publish-date>_<cover-id>_<slug>/`, the bri
 
 Show the render and wait for the user's verdict.
 
-Once confirmed, **record the headline and subhead** in `agent-guides/blog/DISTRIBUTION_LOG.md` § Cover headlines, and mark the row's Cover img cell. The headline is not recoverable from the JPEG, and the Instagram script for this briefing has to open against it (`SCRIPT_GUIDE.md` § STOP). Skipping this strands the script agent.
+Once confirmed, **record the headline and subhead** in `agent-guides/blog/DISTRIBUTION_LOG.md` § Cover headlines, and mark the row's Cover img cell. The headline is not recoverable from the JPEG, and the infographic and session notes are built against it.
 
-If § Cover headlines already holds a row for this slug, its script was written first. **Build to that headline** rather than inventing a new one, or if it is genuinely wrong, say so and settle it with the user before rendering.
+If § Cover headlines already holds a row for this slug, **build to that headline** rather than inventing a new one, or if it is genuinely wrong, say so and settle it with the user before rendering.
 
 Drive for Desktop can be mounted and readable while its upload queue is stalled, so step 3 is not optional. If nothing reaches the cloud, tell the user to check the Drive icon in the Windows system tray for Paused or a sign-in prompt.
 

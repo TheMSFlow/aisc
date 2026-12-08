@@ -68,6 +68,10 @@ next-env.d.ts
 /content/session-notes/
 /content/scripts/
 
+# The founder's review notes on blog posts, written by the Awakening control
+# (scripts/control/). Private: this repo is pushed.
+/content/desk/
+
 # social cover source art (large binaries, local-only design inputs).
 # Never read at build time: COVERS.background in src/lib/blog/taxonomy.js
 # names these files, but nothing on the site consumes them. Covers are

@@ -17,22 +17,16 @@
 4. **A new publish appends a row.** When a briefing flips to `draft: false` (per `TASKS.md` #10), add it to the bottom of the queue the same day.
 5. **Every link carries UTMs, and lives in the first comment.** Never in the post body. Exact spelling per `SOCIAL_GUIDE.md` § Link Tracking. A link posted bare is untracked permanently; a link in the body costs reach and breaks the comparison between posts.
 6. **Infographic is conditional.** Mark `n/a` where the briefing has no extractable structure. That is a legitimate outcome, not a gap.
-7. **Record the cover headline.** Every built cover gets a row in § Cover headlines the same session. The script that follows it depends on that text, and it is not recoverable from the JPEG.
-8. **Session notes: the pause is under review.** It was set 2026-08-13 because there is no shooting equipment for the 15-minute long-form, and the deck existed only to be recorded from. **That reasoning weakened when the format changed on 2026-08-14**, because a detailed summary of the briefing is useful to read whether or not anything is ever filmed. Row 15 was built on request the same day, so the queue currently has a deck for every published briefing. **Whether row 16 gets one automatically is Michael's call and is not yet settled.** Until it is, ask rather than assume. The Script column still carries the active video asset either way.
+7. **Record the cover headline.** Every built cover gets a row in § Cover headlines the same session. The infographic and session notes follow it, and it is not recoverable from the JPEG.
+8. **Every post gets session notes, and no post gets a script (2026-11-29).** Each post owes a long video, recorded from its deck, and a short one, spoken from its main idea and high points. The `Script` column is history: leave it `—` on new rows. The two videos (long: 10 minutes or more; short: under 3) are tracked in the Awakening control, not in this table's `Video` column.
 
 ## The dashboard
 
-**Added 2026-09-03.** `npm run dashboard` serves a local control room at `http://localhost:3010` that reads this file, `TOPIC_LEDGER.md` and `content/`, and shows the queue, the publish pipeline, taxonomy coverage, and drift between what this log claims and what is actually on disk.
+`npm run dashboard` (or `npm run aisc`, with the site) serves the **Awakening control** at `http://localhost:3010`: one focused view per post, with its notes, thoughts, visuals, session notes, videos and shares. Rebuilt 2026-11-29; plan in `CONTROL_PLAN.md`, code in `scripts/control/`. Overview, pipeline, coverage and the log's drift against the disk open in a panel from the list.
 
-**It writes back.** Ticking a post writes the date and live URL into the platform cell of the queue table below, and only that cell. This file stays the source of truth; the dashboard is a view onto it with one write path. Nothing else in the file is touched, and the write is verified by reading it back before it commits.
+**It writes to this file in one place.** Recording a share writes the date and live URL into that platform's cell of the queue table below, and only that cell, verified by reading it back. This file stays the source of truth.
 
-**A YouTube column was added to the queue table the same day**, because the dashboard tracks all three platforms and a tick needs a cell to write into. Every existing row was padded with `—`. The column stays empty while the channel is paused.
-
-**It shows the assets, not just their status.** Clicking a briefing opens a drawer with the cover and infographic as images (click to enlarge), the script rendered from its markdown source, and the session-notes deck rendered slide by slide from its spec, so a deck can be read without opening PowerPoint. A Files tab lists what is in the folder with sizes, and Open launches any file in its own application. Deep link: `#assets/<slug>` opens a drawer, `#assets/<slug>/script` opens it on a given tab.
-
-The browser half lives in `scripts/dashboard.client.js` and is served at `/dashboard.js`. It is a separate file on purpose: inlined in a template literal, every backslash was silently eaten, which turned one regex into a block comment.
-
-The dashboard is local only. It binds to 127.0.0.1, makes no network calls, and nothing it renders leaves the machine.
+The founder's notes, video progress and thoughts are kept in `content/desk/`, private and gitignored. Run `node scripts/control/tests/walk.mjs` after changing the control. It is local only, binds to 127.0.0.1 and sends nothing anywhere.
 
 ## Legend
 
@@ -132,9 +126,9 @@ A row marked `✓ local` means the asset is built and finished. It is not waitin
 
 ## Cover headlines
 
-**Added 2026-08-13.** The headline that shipped on a cover exists nowhere but inside the JPEG, which is on Drive and unreadable as text. The Instagram script needs it: the STOP line answers to the cover headline, because the cover is that video's poster frame (`SCRIPT_GUIDE.md` § STOP).
+**Added 2026-08-13.** The headline that shipped on a cover exists nowhere but inside the JPEG, which is unreadable as text. The infographic and session notes are built against it.
 
-So the cover agent records it here on delivery, and the script agent reads it here. One row per built cover.
+So the cover agent records it here on delivery. One row per built cover.
 
 **All seven rewritten and approved 2026-08-13** against the stranger test and the three ways a headline lies. Only row 1 survived the pass unchanged, and only row 1 kept a subhead.
 
@@ -161,7 +155,6 @@ So the cover agent records it here on delivery, and the script agent reads it he
 
 Superseded headlines, kept as worked examples of the three faults: "They Learned It in a Weekend" (unresolved referent), "Your Students Learned AI in a Weekend" (asserts something untrue), "You Are Handing AI the Wrong Work" (convicts the reader), "Your AI Policy Is Two Years Behind Your Students" (presupposes a policy exists).
 
-Where a script is written before its cover, the script agent adds the row with the headline it implies, and the cover agent builds to it. Either order is fine. What is not fine is the two disagreeing.
 
 ## Notes
 

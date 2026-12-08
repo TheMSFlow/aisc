@@ -15,26 +15,22 @@ One published briefing produces, on request and one at a time:
 |-------|----------|---------|
 | **Video cover** | Instagram | **Claude** |
 | **Infographic** | LinkedIn | **Claude**, only where the briefing has structure worth visualizing |
-| **Instagram script** | Instagram | **Claude.** 2 to 3 minute portrait video. Spec in `SCRIPT_GUIDE.md` |
-| **Session notes** | YouTube | **Claude.** The deck Michael records the long-form video from. **Paused, see below** |
-| Video | Instagram | Michael records vertical from the Instagram script |
+| **Session notes** | YouTube | **Claude.** The deck Michael records the long video from |
+| Long video | YouTube | Michael records it from the session notes. 10 minutes or more |
+| Short video | Instagram | Michael records it from the post's main idea and high points. Under 3 minutes |
 | Post copy | Both | Michael, written to the spec below |
 | Posting, scheduling, first comment | Both | Michael, manually |
 | YouTube thumbnail | YouTube | Later, with the long-form video. Rules pending, Michael supplies |
 | Carousel | LinkedIn | Later, once the routine holds. Template pending |
 
-**Claude's job is the cover image, the infographic, the Instagram script, and the session notes.** Everything else is Michael's, handled manually. Offer the rest only when asked.
+**Claude's job is the cover image, the infographic, and the session notes.** Everything else is Michael's, handled manually. Offer the rest only when asked.
 
-### YouTube is paused on equipment, 2026-08-13
+### Two videos for every post, and no scripts (2026-11-29)
 
-The 15-minute long-form video needs shooting equipment Michael does not have yet. Until he does:
-
-- **The Instagram vertical is the primary video asset, not a cut-down.** The old model had Michael cutting Instagram and LinkedIn shorts out of the YouTube recording. With no recording to cut from, the vertical is originated: written to its own script, straight from the briefing.
-- **Do not build session notes for new briefings.** The deck exists to be recorded from, and nothing is being recorded. Row 1 already has one, built 2026-08-01, before the pause.
-- **The Instagram script derives from the briefing, not from the session notes.** Deriving a 3-minute script from a 15-minute deck that will never be shot is work for nobody.
-- `utm_source=youtube` stays in the convention but goes unused until the channel restarts.
-
-When the equipment lands, session notes resume and the two videos coexist: the vertical stays originated rather than reverting to a cut-down, because a 3-minute clip carved out of a 15-minute talking head reads as an offcut in a vertical feed.
+- **Every post owes at least 1 long video and 1 short video.** The long one is 10 minutes or more; the short one is under 3 minutes. Both are tracked on the post in the Awakening control.
+- **The deck comes first.** The long video is recorded from the session notes, so a deck is built for every post. The equipment pause of 2026-08-13 is over.
+- **No vertical script is written.** Founder: "I don't need a script, I only need the main idea and high points." The short video is spoken from those, shown on each post in the Awakening control: the main idea is the post's description and the high points are its section headings.
+- Scripts already written stay in their posts' folders. The guide, builder agent and Word tool were retired.
 
 **One briefing at a time, all of its assets together.** Revised 2026-08-13. The full set for one queue row is produced in a single sitting, off one reading of the briefing, into `content/social/<publish-date>_<cover-id>_<slug>/`. Michael moves that folder to Drive himself; **no agent touches Drive and no agent deletes what it produced.**
 
@@ -50,18 +46,18 @@ Working several rows at once is still forbidden. The rule was always about not m
 | 2 | **GATE 1.** Only once accepted, publish it: `draft: false`, real date, link graph clean, ledger confirmed | Claude |
 | 3 | Headline proposed **as text**, against the rules below | Claude proposes, **Michael approves** |
 | 4 | **GATE 2.** Cover rendered to the approved words, Michael confirms the render | Claude builds |
-| 5 | Script, infographic and session notes, one sitting, all against the approved headline | Claude |
+| 5 | Infographic and session notes, one sitting, both against the approved headline | Claude |
 | 6 | Record, post, log the live URLs in the queue | Michael |
 
 **Why the gates sit exactly there.**
 
 **Gate 1 is the 404 rule.** An asset pointing at an unpublished slug is a dead link, so nothing is produced for a briefing that has not shipped. This is rule 1 in `DISTRIBUTION_LOG.md` and it has never moved.
 
-**Gate 2 is the headline, and it is the expensive one.** Every downstream asset inherits it: the script's STOP line answers it (`SCRIPT_GUIDE.md` § STOP), the infographic reads off the same reframe, the deck is built from the same argument. Changing a headline after the set exists means rebuilding the set. On 2026-08-14 four covers were rewritten on review and row 8's script had to be rewritten with its cover, which is the exact cost this gate exists to avoid.
+**Gate 2 is the headline, and it is the expensive one.** Every downstream asset inherits it: the infographic reads off the same reframe, the deck is built from the same argument. Changing a headline after the set exists means rebuilding the set. On 2026-08-14 four covers were rewritten on review and row 8's script had to be rewritten with its cover (scripts were still written then), which is the exact cost this gate exists to avoid.
 
 **Approve the words, not the picture.** The gate is on the headline as text. Rendering is a single command and the render is a confirmation step, not the decision. A cover approved as an image is a headline approved after the fact.
 
-**Within step 5, order still matters:** script first, because its opening is the line most tightly bound to the headline, then the infographic if the piece has structure, then the session notes.
+**Within step 5:** the infographic first if the piece has structure, then the session notes.
 
 ## The Queue
 
@@ -617,8 +613,7 @@ These are unsettled. Do not invent an answer; ask. All three of the first are ex
 
 | Decision | Status |
 |----------|--------|
-| ~~Instagram script spec~~ | **Settled 2026-08-13.** Full spec in `SCRIPT_GUIDE.md`. It is a true word-for-word script, a deliberate break from the never-a-script rule that governs session notes, justified by runtime. One reframe, 340 to 400 words, six beats. The agent that builds against it is not written yet |
 | **YouTube thumbnail** | Deferred until the channel restarts. Michael supplies a new set of rules then. Do not spec it before that. Known constraint: covers render onto finished 1080×1350 art in `content/backgrounds/`, and no 16:9 equivalent exists, so a thumbnail is drawn like the infographic rather than composited like a cover. It also inherits the YouTube side of the title asymmetry, front-loading the primary query, not the cover side |
 | **Infographic fallback** | What LinkedIn gets when a briefing has no structure to visualize. Pull-quote card, or video only that day |
-| ~~Session-notes spec files~~ | **Settled 2026-08-13: tracked.** Specs and script markdown live in `content/sources/<slug>/`, in version control. Deliverables stay gitignored in `content/social/`. Not `content/awakening/`, because the post loader reads `.md` there and would treat a script as a briefing |
+| ~~Session-notes spec files~~ | **Settled 2026-08-13: tracked.** Specs live in `content/sources/<slug>/`, in version control. Deliverables stay gitignored in `content/social/`. Not `content/awakening/`, because the post loader reads `.md` there and would treat a source file as a briefing |
 | **Carousel template** | Michael supplies later |
