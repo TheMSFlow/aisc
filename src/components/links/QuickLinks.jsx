@@ -41,12 +41,12 @@ const links = [
     // The free sprint for organizations (founder, 2026-11-21).
     id: "office-sprint",
     badge: "For Organizations",
-    headline: "AI Stakeholder Office Sprint",
+    headline: "AI Office Sprint",
     persona:
       "For organizations that know AI matters, but not what to do next. Three live sprints introduce your people to AI Leadership, Monday to Wednesday. On Thursday, your leadership reads how ready they are and where AI fits in your work.",
-    promise: "Know your next step with AI in one week.",
+    promise: "Know your next step with AI in three days.",
     note: "Online, no AI tools needed, and no company data shared.",
-    cta: "See the AI Stakeholder Office Sprint",
+    cta: "See the AI Office Sprint",
     href: "/office-sprint",
     external: false,
   },

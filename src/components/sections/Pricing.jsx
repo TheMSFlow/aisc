@@ -386,7 +386,7 @@ export default function Pricing() {
                 href="/office-sprint"
                 className="font-semibold text-msblue underline decoration-msblue/30 underline-offset-4 transition-colors hover:decoration-msblue"
               >
-                Start with a free AI Stakeholder Office Sprint for your team.
+                Start with a free AI Office Sprint for your team.
               </a>
             </p>
 

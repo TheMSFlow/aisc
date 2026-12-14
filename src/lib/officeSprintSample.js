@@ -1,4 +1,4 @@
-// A simulated AI Stakeholder Office Sprint, used to show (not tell) what the
+// A simulated AI Office Sprint, used to show (not tell) what the
 // report looks like on /office-sprint (founder, 2026-11-22). The organization
 // is fictional (Alder Lane Co.) and is shown as its report, without a "Sample" label. The numbers are internally
 // consistent, and they keep the promises the page makes: group totals only,

@@ -913,7 +913,7 @@ export default function OfficeSprintReport() {
             <p className="text-sm font-semibold">{SAMPLE_ORG.name}</p>
             <p className="text-xs text-dark-blue/45">
               <span className="hidden sm:inline">
-                AI Stakeholder Office Sprint report
+                AI Office Sprint report
               </span>
             </p>
           </div>
@@ -967,7 +967,7 @@ export default function OfficeSprintReport() {
               </div>
               <div className="mt-6 flex items-center justify-between border-t border-dark-blue/8 pt-4">
                 <span className="text-[11px] tabular-nums leading-snug text-dark-blue/45">
-                  Source: AI Stakeholder Office Sprint,{" "}
+                  Source: AI Office Sprint,{" "}
                   {SAMPLE_ORG.name.replace(/\.$/, "")}. {panel.source}.
                   <span className="ml-2">
                     {active + 1} / {PANELS.length}
@@ -1041,7 +1041,7 @@ export function ReportPreview() {
         <div className="flex items-center justify-between border-b border-dark-blue/8 px-4 py-2.5">
           <p className="text-xs font-semibold">{SAMPLE_ORG.name}</p>
           <p className="text-[10px] text-dark-blue/45">
-            AI Stakeholder Office Sprint report
+            AI Office Sprint report
           </p>
         </div>
         <div className="flex gap-1 border-b border-dark-blue/8 bg-[#f6f7f9] px-3 py-1.5 text-[10px]">

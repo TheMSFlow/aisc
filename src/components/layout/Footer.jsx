@@ -154,7 +154,7 @@ export default function Footer({ showBriefings = true }) {
                   Career Apprentice
                 </FooterLink>
                 <FooterLink href="/ai-readiness">AI Readiness Check</FooterLink>
-                <FooterLink href="/office-sprint">AI Stakeholder Office Sprint</FooterLink>
+                <FooterLink href="/office-sprint">AI Office Sprint</FooterLink>
                 <FooterLink
                   href={`${INTELLIGENCE_URL}/community/sponsor`}
                   external

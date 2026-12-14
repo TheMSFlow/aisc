@@ -1,7 +1,7 @@
 import { B, ContactLink, Heading, Lead, List, P, PolicyPage } from "@/components/policy/PolicyText";
 import { INTELLIGENCE_URL } from "@/lib/sites";
 
-// The AI Stakeholder Office Sprint policy, linked from the request form at
+// The AI Office Sprint policy, linked from the request form at
 // intelligence.michaelsteve.com/form/office-sprint (consent box) and the
 // sprint's FAQ. Built on the AI Readiness Check policy (2026-11-22). It covers
 // the request and, once a sprint runs, the staff's work.
@@ -12,22 +12,22 @@ const REPLY_WITHIN = "30 days";
 const CONTACT_URL = `${INTELLIGENCE_URL}/form/inquiry`;
 
 export const metadata = {
-  title: "Office Sprint Policy | AI Stakeholder Office Sprint",
+  title: "Office Sprint Policy | AI Office Sprint",
   description:
-    "What we collect when your organization applies for and takes the AI Stakeholder Office Sprint, why, who sees it, and what you can do about it.",
+    "What we collect when your organization applies for and takes the AI Office Sprint, why, who sees it, and what you can do about it.",
   alternates: { canonical: "/policy/office-sprint" },
 };
 
 export default function OfficeSprintPolicyPage() {
   return (
     <PolicyPage
-      title="AI Stakeholder Office Sprint policy"
+      title="AI Office Sprint policy"
       lastUpdated={LAST_UPDATED}
-      back={{ href: "/office-sprint", label: "Back to the AI Stakeholder Office Sprint" }}
+      back={{ href: "/office-sprint", label: "Back to the AI Office Sprint" }}
     >
       <Lead>
         <B>Michael Steve Clarity Studio</B>{" "}(&ldquo;we&rdquo;) runs aistakeholderchallenge.com
-        and the AI Stakeholder Office Sprint. This policy explains what we collect when an
+        and the AI Office Sprint. This policy explains what we collect when an
         organization applies for the sprint and when its people take part, why, and what you can do
         about it.
       </Lead>

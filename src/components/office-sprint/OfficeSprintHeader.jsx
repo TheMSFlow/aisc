@@ -19,7 +19,7 @@ export default function OfficeSprintHeader() {
             href="/office-sprint"
             className="os-serif whitespace-nowrap text-lg tracking-[-0.01em] text-white sm:text-xl"
           >
-            AI Stakeholder <span className="font-semibold">Office Sprint</span>
+            AI <span className="font-semibold">Office Sprint</span>
           </Link>
 
           <a

@@ -61,7 +61,7 @@ export function OfficeSprintHero() {
               For organizations
             </p>
             <h1 className="os-serif text-4xl font-medium leading-[1.05] tracking-[-0.01em] text-white sm:text-5xl xl:text-6xl">
-              Know your next step with AI in one week.
+              Know your next step with AI in three days.
             </h1>
             <p className="mt-8 max-w-2xl text-base font-light leading-relaxed text-white/70 sm:text-lg">
               Three live sprints introduce your people to AI Leadership. As they
@@ -458,7 +458,7 @@ const QUESTIONS = [
             href="/policy/office-sprint"
             className="font-medium text-msblue underline underline-offset-2"
           >
-            AI Stakeholder Office Sprint policy
+            AI Office Sprint policy
           </a>{" "}
           has the detail.
         </span>

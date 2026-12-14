@@ -1,5 +1,7 @@
 # AI Stakeholder Office Sprint: Plan
 
+> **Renamed "AI Office Sprint" on 2026-12-14** (founder: shorter and better; its concepts still come from the AI Stakeholder Challenge). The sites were renamed the same day. This plan keeps the old name as the record of the decisions made under it.
+
 Drafted 2026-11-21 from the founder's brief and his answers the same day. Nothing is built yet.
 
 ## 1. How the AI Stakeholder offers are grouped

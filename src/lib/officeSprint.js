@@ -1,4 +1,4 @@
-// The AI Stakeholder Office Sprint: one place for its facts and links, so the
+// The AI Office Sprint: one place for its facts and links, so the
 // page, the footer, /links and the Pricing card never drift apart.
 // Plan and decisions: program/OFFICE_SPRINT_PLAN.md (founder, 2026-11-21).
 
