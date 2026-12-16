@@ -254,3 +254,108 @@ table.all .num { text-align: right; font-variant-numeric: tabular-nums; }
 @media (prefers-reduced-motion: no-preference) {
   .work { transition: grid-template-columns 180ms ease; }
 }
+
+/* ---- spaces: Blog posts | LinkedIn (2026-12-16) ---- */
+.spaces { display: flex; gap: 4px; margin: 12px 12px 0 16px; padding: 3px; border-radius: 9px; background: rgb(0 3 76 / 0.06); }
+.spaces a { flex: 1; text-align: center; padding: 5px 8px; border-radius: 7px; color: var(--soft); text-decoration: none; font-size: 13px; }
+.spaces a:hover { color: var(--ink); }
+.spaces a[aria-current="page"] { background: var(--paper); color: var(--ink); font-weight: 600; box-shadow: 0 0 0 1px var(--line); }
+.folded .spaces { display: none; }
+
+/* ---- the LinkedIn idea bank ---- */
+.bank-tabs { padding-top: 4px; gap: 0 14px; }
+.work.bank { grid-template-columns: 340px minmax(0, 1fr); }
+.work.bank.folded { grid-template-columns: 52px minmax(0, 1fr); }
+.posts .p-next { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.bank-tabs button span { margin-left: 5px; color: var(--faint); font-weight: 400; font-variant-numeric: tabular-nums; }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 20px 0; }
+.filters button { padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); font-size: 12.5px; color: var(--soft); }
+.filters button[aria-pressed="true"] { border-color: var(--accent); color: var(--ink); background: var(--lilac); }
+.group-head { padding: 14px 20px 4px; font-size: 12.5px; font-weight: 600; color: var(--soft); }
+.p-tag { display: inline-block; margin-left: 6px; font-size: 11.5px; color: var(--faint); }
+.p-tag.posted { color: var(--accent); }
+.add-idea { margin: 10px 20px 4px; padding: 8px 12px; border-radius: 8px; background: var(--ink); color: #fff; font-weight: 600; text-align: center; }
+.add-idea:hover { background: var(--blue); }
+
+.piece-head .where { margin-top: 6px; font-size: 12.5px; color: var(--soft); }
+.piece-head .where code { font: inherit; color: var(--ink); }
+.piece-head .context { margin-top: 8px; max-width: 78ch; font-size: 13px; color: var(--soft); }
+.piece-body { flex: 1; min-height: 0; overflow-y: auto; padding: 22px 28px 28px; }
+.editor { display: block; width: 100%; max-width: 74ch; min-height: 60vh; padding: 20px 22px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper);
+  color: var(--ink); font: 400 17px/1.62 var(--read); resize: vertical; }
+.editor:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgb(99 104 218 / 0.16); }
+.editor[readonly] { background: var(--field); }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; max-width: 74ch; margin-top: 14px; }
+.bar .grow { flex: 1; }
+.btn-save { padding: 8px 16px; border-radius: 8px; background: var(--ink); color: #fff; font-weight: 600; }
+.btn-save:disabled { opacity: .4; cursor: default; }
+.btn-delete { padding: 8px 12px; border-radius: 8px; color: var(--next); }
+.btn-delete:hover { background: rgb(135 5 113 / 0.08); }
+.dirty { font-size: 12.5px; color: var(--next); }
+.note-ro { max-width: 74ch; margin-bottom: 12px; padding: 10px 14px; border-radius: 8px; background: var(--lilac); font-size: 13px; color: var(--soft); }
+.idea-form { display: grid; gap: 14px; max-width: 74ch; }
+.idea-form label { display: grid; gap: 5px; font-size: 13px; font-weight: 600; }
+.idea-form input, .idea-form select { padding: 8px 11px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); font: 400 14.5px var(--ui); color: var(--ink); }
+.idea-form .editor { min-height: 34vh; }
+.idea-form .editor.small { min-height: 8.5em; font-size: 15px; }
+.kinds { display: flex; flex-wrap: wrap; gap: 6px; }
+.kinds button { padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--soft); font-weight: 400; }
+.kinds button[aria-pressed="true"] { border-color: var(--accent); background: var(--lilac); color: var(--ink); font-weight: 600; }
+.blank { max-width: 60ch; padding: 40px 28px; color: var(--soft); }
+.blank h3 { margin-bottom: 8px; color: var(--ink); font-size: 19px; font-weight: 600; }
+
+/* ---- LinkedIn month board (2026-12-16) ---- */
+.views { display: flex; gap: 18px; margin: 14px 20px 0; border-bottom: 1px solid var(--line); }
+.views button { padding: 0 0 8px; border-bottom: 2px solid transparent; margin-bottom: -1px; color: var(--soft); font-weight: 600; font-size: 14px; }
+.views button[aria-selected="true"] { color: var(--ink); border-color: var(--ink); }
+.folded .views { display: none; }
+
+.head-top.month-nav { display: flex; align-items: center; justify-content: flex-start; gap: 10px; }
+.nav-step { width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); font-size: 18px; line-height: 1; color: var(--ink); }
+.nav-step:hover { border-color: var(--accent); }
+.nav-now { margin-left: 6px; font-size: 12.5px; color: var(--accent); }
+
+.board { display: grid; gap: 8px; max-width: 1180px; }
+.board-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.col-head { display: grid; gap: 2px; padding: 0 4px 4px; }
+.col-head b { font-size: 13px; font-weight: 600; }
+.col-head span { font-size: 12px; color: var(--soft); }
+.cell { position: relative; display: flex; flex-direction: column; gap: 6px; min-height: 118px; padding: 10px 12px 16px; text-align: left;
+  border-radius: 10px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); overflow: hidden; }
+.cell.none { border: 0; background: none; }
+.cell.open { border-style: dashed; background: transparent; }
+.cell:hover { border-color: var(--accent); }
+.cell.picked { border-color: var(--ink); box-shadow: 0 0 0 2px var(--ink); }
+.cell.past { opacity: .55; }
+.cell.today .c-date { background: var(--ink); color: #fff; }
+.c-date { align-self: flex-start; min-width: 24px; padding: 1px 6px; border-radius: 6px; font-size: 12.5px; font-weight: 600; font-variant-numeric: tabular-nums; text-align: center; }
+.c-title { font: 400 14.5px/1.35 var(--read); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.c-stage { margin-top: auto; font-size: 12px; color: var(--soft); }
+.c-open { margin-top: auto; font-size: 12.5px; color: var(--faint); }
+.kind-blog .c-stage { color: var(--accent); }
+.kind-blog { border-left: 3px solid var(--accent); }
+.cell.missing .c-title { color: var(--next); }
+.cell .c-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: rgb(0 3 76 / 0.06); }
+.c-bar i { display: block; height: 100%; background: var(--accent); }
+
+.day { padding: 16px 20px 24px; overflow-y: auto; }
+.day h3 { font-size: 18px; font-weight: 600; }
+.day-type { margin-top: 4px; font-size: 13px; color: var(--soft); }
+.day-hint { font-size: 13.5px; color: var(--soft); }
+.legend { list-style: none; display: grid; gap: 8px; margin-top: 16px; padding: 0; font-size: 12.5px; color: var(--soft); }
+.legend li { display: grid; grid-template-columns: 54px 1fr; align-items: center; gap: 10px; }
+.legend .c-bar { position: static; display: block; height: 4px; border-radius: 2px; overflow: hidden; background: rgb(0 3 76 / 0.08); }
+.day-what { margin: 16px 0; padding: 12px 14px; border-radius: 10px; background: var(--paper); border: 1px solid var(--line); }
+.day-title { font: 400 16px/1.4 var(--read); }
+.day-from { margin-top: 6px; font-size: 12.5px; color: var(--soft); }
+.day-warn { margin-top: 6px; font-size: 12.5px; color: var(--next); }
+.day-link { display: inline-block; margin-top: 8px; font-size: 13px; color: var(--accent); }
+.day-label { display: grid; gap: 6px; margin-top: 14px; font-size: 13px; font-weight: 600; }
+.day-label input, .day-label select, .day-label textarea { padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper);
+  font: 400 14px var(--ui); color: var(--ink); width: 100%; }
+.day-label textarea { font: 400 14.5px/1.5 var(--read); resize: vertical; }
+.stages { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.stages button { padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); font-size: 12.5px; color: var(--soft); }
+.stages button[aria-checked="true"] { border-color: var(--ink); background: var(--ink); color: #fff; }
+.day-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.day-clear { margin-top: 10px; padding-left: 0; font-size: 13px; }

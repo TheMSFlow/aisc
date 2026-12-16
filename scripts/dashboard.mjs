@@ -29,6 +29,9 @@ import { fileURLToPath } from "node:url";
 import { spawn } from "node:child_process";
 import matter from "gray-matter";
 import { controlList, controlOverview, controlPost } from "./control/view.mjs";
+import { bank, changeIdea, changePiece } from "./control/bank.mjs";
+import { month as boardMonth, changeSlot } from "./control/board.mjs";
+import { changeFind } from "./control/news.mjs";
 import { change as changeNote, changeVideo, changeThought } from "./control/store.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -728,6 +731,58 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  // The LinkedIn idea bank: his ideas, and every piece of content outside the blog.
+  if (req.method === "POST" && ["/api/linkedin/idea", "/api/linkedin/piece", "/api/linkedin/slot", "/api/linkedin/news"].includes(req.url)) {
+    let body = "";
+    req.on("data", (c) => {
+      body += c;
+      if (body.length > 1e6) req.destroy();
+    });
+    req.on("end", () => {
+      try {
+        const what = JSON.parse(body || "{}");
+        const made =
+          req.url === "/api/linkedin/idea"
+            ? changeIdea(what)
+            : req.url === "/api/linkedin/slot"
+              ? changeSlot(what)
+              : req.url === "/api/linkedin/news"
+                ? changeFind(what)
+                : changePiece(what);
+        json(res, 200, { ok: true, ...made });
+      } catch (e) {
+        json(res, 400, { ok: false, error: e.message });
+      }
+    });
+    return;
+  }
+
+  // The month board: Wednesdays from the blog queue, what is not yet on LinkedIn.
+  if (req.url.startsWith("/api/linkedin/board")) {
+    try {
+      const ym = new URL(req.url, "http://x").searchParams.get("month") || today().slice(0, 7);
+      const state = build();
+      const titles = Object.fromEntries(state.posts.map((p) => [p.slug, p.title]));
+      const blog = state.rows.map((r) => {
+        const cell = r.posts.LinkedIn || "—";
+        const date = /\d{4}-\d{2}-\d{2}/.exec(cell)?.[0] || "";
+        return { slug: r.slug, row: r.n, title: titles[r.slug] || r.slug, linkedin: date, link: /https?:\/\/\S+/.exec(cell)?.[0] || "" };
+      });
+      const b = bank();
+      return json(res, 200, { ...boardMonth(ym, { blog, bank: b.items }), blog, bank: b.items.map(({ id, title, tab, project, part }) => ({ id, title, tab, project, part })) });
+    } catch (e) {
+      return json(res, 400, { error: e.message });
+    }
+  }
+
+  if (req.url === "/api/linkedin/bank") {
+    try {
+      return json(res, 200, bank());
+    } catch (e) {
+      return json(res, 500, { error: e.message });
+    }
+  }
+
   if (req.method === "POST" && req.url === "/api/post") {
     let body = "";
     req.on("data", (c) => {
@@ -802,6 +857,9 @@ const server = http.createServer((req, res) => {
     "/": ["index.html", "text/html"],
     "/control/app.css": ["app.css", "text/css"],
     "/control/app.js": ["app.js", "text/javascript"],
+    "/linkedin": ["linkedin.html", "text/html"],
+    "/control/linkedin.js": ["linkedin.js", "text/javascript"],
+    "/control/board.js": ["board.js", "text/javascript"],
   };
   if (CONTROL_FILES[req.url]) {
     const [file, type] = CONTROL_FILES[req.url];

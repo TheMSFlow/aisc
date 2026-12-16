@@ -56,6 +56,8 @@ This project is the landing page for the **AI Stakeholder Challenge (AISC)** —
 - **`agent-guides/blog/SOCIAL_GUIDE.md`** — For LinkedIn and Instagram assets made from published briefings. Cover anatomy and the three design families, headline gradients, the background map, the infographic-fit rule, the UTM convention. Assets are built one at a time on request, never in batch.
 - **`.claude/agents/cover.md`** and **`.claude/agents/infographic.md`** — the two builders. Ask them by name rather than rebuilding the reasoning. No vertical scripts are written (founder, 2026-11-29).
 - **`agent-guides/blog/CONTROL_PLAN.md`** — The Awakening control (`npm run dashboard`): one focused view per post. What is built and what is next.
+- **`agent-guides/blog/LINKEDIN_PLAN.md`** — The LinkedIn space of the control (`/linkedin`): the idea bank of every piece of content outside the blog, the month board to come, and the founder's decisions.
+- **`agent-guides/blog/NEWS_GUIDE.md`** — When the founder says "find the news" (or /find-news), and on the daily run: 3 to 5 stories a leader must take a position on, added to the News tab of the LinkedIn bank.
 - **`agent-guides/blog/NOTES_GUIDE.md`** — When the founder says "pick up my notes": his review notes on blog posts, how to act on them and answer.
 - **`agent-guides/blog/THOUGHTS_GUIDE.md`** — When the founder says "draft my thoughts": drafts from what he wrote on a post, beside his words.
 - **`agent-guides/blog/DISTRIBUTION_LOG.md`** — The social manifest and queue. What has been produced, what has shipped, and which briefing is next. Check it before making any social asset; update it after.
