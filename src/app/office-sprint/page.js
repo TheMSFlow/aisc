@@ -26,11 +26,12 @@ const TITLE = "AI Office Sprint | Michael Steve";
 const DESCRIPTION =
   "For organizations that know AI matters, but not what to do next. Three live sprints of 45 minutes for 5 to 20 key people, Monday to Wednesday, then a report for your leadership on Thursday: where AI fits, what stands in the way, how your people respond and the AI policy they would keep.";
 
-// The founder's LinkedIn Featured cover "AI Office Sprint" (2026-12-14), so the
-// link and the Featured card look the same. It replaced the generated card in
-// ./opengraph-image.jsx, which would override this if it came back.
+// The founder's LinkedIn Featured cover "AI Office Sprint" (redesigned
+// 2026-12-16), so the link and the Featured card look the same. It replaced the
+// generated card in ./opengraph-image.jsx, which would override this if it came
+// back. A new file name for each new design, so share previews don't keep the old one.
 const OG_IMAGE = {
-  url: "/office-sprint/og-ai-office-sprint.jpg",
+  url: "/office-sprint/og-ai-office-sprint-2026-12-16.jpg",
   width: 1200,
   height: 627,
   alt: "AI Office Sprint: know your next step with AI in three days",

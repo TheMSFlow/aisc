@@ -9,9 +9,10 @@ const DESCRIPTION =
 // carries the founder's artwork, GA counts every visit, and the booking URL
 // lives in one place (BOOKING_URL in the component) if it ever changes.
 // The artwork is the founder's LinkedIn Featured cover "Start with Clarity"
-// (2026-12-14), so the link and the Featured card look the same.
+// (redesigned 2026-12-16), so the link and the Featured card look the same.
+// A new file name for each new design, so share previews don't keep the old one.
 const OG_IMAGE = {
-  url: "/clarity-call/og-start-with-clarity.jpg",
+  url: "/clarity-call/og-clarity-call-2026-12-16.jpg",
   width: 1200,
   height: 627,
   alt: "Start with Clarity: book your 20-minute clarity call with Michael Steve",
